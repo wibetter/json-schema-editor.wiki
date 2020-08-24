@@ -1,0 +1,50 @@
+## json-schema-editor功能组件（后续简称JSONSchema）
+> 主要用于json结构/格式的可视化编辑，通过JSONSchema可视化界面可以生成一份对应的schema数据；
+
+## 新版JSONSchema功能点
+1. 支持11种基础类型组件（input、boolean、 date、date-time、 time、 url、 textarea、number、color、radio、 select）
+1. 支持8个特殊类型组件（Object、Array、Json、datasource、Event、CodeArea、htmlArea、quantity）
+1. 拖拽排序：用于调整字段显示顺序
+1. 复制功能：复用现有的类型字段，比如直接复用已经设置了相似属性字段的Object类型
+1. 复杂嵌套（支持Object嵌套Object和Array类型、支持Array嵌套Array类型）
+1. 高级配置功能（用于编辑description、placeholder、isRequired、default、readOnly、数值类型的minimum和maximum、数组类型的minimum-child、maximum-child属性）
+
+
+### 11种基础类型组件简介
+* 1、input 文本输入类型组件
+* 2、textarea 多行文本输入类型组件
+* 3、boolean 开发选择类型组件
+* 4、date 时间类型组件(用于选择年月日)
+* 5、date-time 时间类型组件(用于选择年月日时分秒)
+* 6、time 时间类型组件(用于选择时分秒)
+* 7、url 地址输入类型组件
+* 8、number 数值输入类型组件
+* 9、color 颜色选择类型组件
+* 10、radio 单选类型组件
+* 11、select 多选类型组件
+
+
+### 8个特殊类型组件简介
+* 1、Quantity  计量单位输入类型(组合类型组件，用于输出尺寸、大小类型的数值)
+* 2、Json  json数据类型组件(用于编辑和展示JSON数据)
+* 3、CodeArea  函数类型组件(用于编辑和展示JS function类型的数据)
+* 4、HtmlArea  页面代码类型组件(用于编辑和展示HTML代码片段)
+* 5、Object  对象类型组件，可嵌套11种基础类型组件，以及Oject和Array复杂类型（Object嵌套Object和Array可以设置复杂数据类型）
+* 6、Array  数组类型组件，一级子项只能放置Object对象类型，其Object子项可嵌套11种基础类型组件和Array复杂类型（Object子项没有放开嵌套Object，避免数据过于复杂）
+* 7、DataSource  数据源类型组件，包含本地数据源类型和远程数据源类型
+* 8、Event 事件类型组件，包含触发事件类型和注册监听事件类型
+
+### 高级配置功能简介
+> 高级配置功能：在JSONSchema的高级设置模态框，主要用于配置当前数据的各类提示和限制
+* 1、在JSONSchema设置description内容后，在JSONEditor中，鼠标hover到Title时可以查看到更详细的描述内容
+* 2、在JSONSchema设置placeholder内容后，在JSONEditor中，输入类型未添数值的时候可以看到输入提示
+* 3、在JSONSchema设置isRequired后，在JSONEditor中，暂未实现
+* 4、在JSONSchema设置default内容后，在JSONEditor中对应的字段有了默认值
+* 5、在JSONSchema设置readOnly后，在JSONEditor中对应的字段会处于是否可编辑状态
+* 6、在JSONSchema设置数值类型的minimum和maximum的数值后，在JSONEditor中对应的Number字段只能填写在minimum和maximum之间的数值，添加超过范围时会对用户进行提示
+* 7、在JSONSchema设置Array数组类型的minimum-child、maximum-child的数值后，在JSONEditor中对应的Array字段至少需要保留minimum-child个子项，最多能添加maximum-child个子项
+
+
+### 其他功能点
+* 1、提供大屏和小屏两中展示模式；
+* 2、支持JSONView模式的类型组件：8个特殊类型组件（Object、Array）
