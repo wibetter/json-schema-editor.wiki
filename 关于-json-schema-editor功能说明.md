@@ -11,40 +11,40 @@
 
 
 ### 11种基础类型组件简介
-* 1、input 文本输入类型组件
-* 2、textarea 多行文本输入类型组件
-* 3、boolean 开发选择类型组件
-* 4、date 时间类型组件(用于选择年月日)
-* 5、date-time 时间类型组件(用于选择年月日时分秒)
-* 6、time 时间类型组件(用于选择时分秒)
-* 7、url 地址输入类型组件
-* 8、number 数值输入类型组件
-* 9、color 颜色选择类型组件
-* 10、radio 单选类型组件
-* 11、select 多选类型组件
+1. input 文本输入类型组件
+1. textarea 多行文本输入类型组件
+1. boolean 开发选择类型组件
+1. date 时间类型组件(用于选择年月日)
+1. date-time 时间类型组件(用于选择年月日时分秒)
+1. time 时间类型组件(用于选择时分秒)
+1. url 地址输入类型组件
+1. number 数值输入类型组件
+1. color 颜色选择类型组件
+1. radio 单选类型组件
+1. select 多选类型组件
 
 
 ### 8个特殊类型组件简介
-* 1、Quantity  计量单位输入类型(组合类型组件，用于输出尺寸、大小类型的数值)
-* 2、Json  json数据类型组件(用于编辑和展示JSON数据)
-* 3、CodeArea  函数类型组件(用于编辑和展示JS function类型的数据)
-* 4、HtmlArea  页面代码类型组件(用于编辑和展示HTML代码片段)
-* 5、Object  对象类型组件，可嵌套11种基础类型组件，以及Oject和Array复杂类型（Object嵌套Object和Array可以设置复杂数据类型）
-* 6、Array  数组类型组件，一级子项只能放置Object对象类型，其Object子项可嵌套11种基础类型组件和Array复杂类型（Object子项没有放开嵌套Object，避免数据过于复杂）
-* 7、DataSource  数据源类型组件，包含本地数据源类型和远程数据源类型
-* 8、Event 事件类型组件，包含触发事件类型和注册监听事件类型
+1. Quantity  计量单位输入类型(组合类型组件，用于输出尺寸、大小类型的数值)
+1. Json  json数据类型组件(用于编辑和展示JSON数据)
+1. CodeArea  函数类型组件(用于编辑和展示JS function类型的数据)
+1. HtmlArea  页面代码类型组件(用于编辑和展示HTML代码片段)
+1. Object  对象类型组件，可嵌套11种基础类型组件，以及Oject和Array复杂类型（Object嵌套Object和Array可以设置复杂数据类型）
+1. Array  数组类型组件，一级子项只能放置Object对象类型，其Object子项可嵌套11种基础类型组件和Array复杂类型（Object子项没有放开嵌套Object，避免数据过于复杂）
+1. DataSource  数据源类型组件，包含本地数据源类型和远程数据源类型
+1. Event 事件类型组件，包含触发事件类型和注册监听事件类型
 
 ### 高级配置功能简介
 > 高级配置功能：在JSONSchema的高级设置模态框，主要用于配置当前数据的各类提示和限制
-* 1、在JSONSchema设置description内容后，在JSONEditor中，鼠标hover到Title时可以查看到更详细的描述内容
-* 2、在JSONSchema设置placeholder内容后，在JSONEditor中，输入类型未添数值的时候可以看到输入提示
-* 3、在JSONSchema设置isRequired后，在JSONEditor中，暂未实现
-* 4、在JSONSchema设置default内容后，在JSONEditor中对应的字段有了默认值
-* 5、在JSONSchema设置readOnly后，在JSONEditor中对应的字段会处于是否可编辑状态
-* 6、在JSONSchema设置数值类型的minimum和maximum的数值后，在JSONEditor中对应的Number字段只能填写在minimum和maximum之间的数值，添加超过范围时会对用户进行提示
-* 7、在JSONSchema设置Array数组类型的minimum-child、maximum-child的数值后，在JSONEditor中对应的Array字段至少需要保留minimum-child个子项，最多能添加maximum-child个子项
+1. 在JSONSchema设置description内容后，在JSONEditor中，鼠标hover到Title时可以查看到更详细的描述内容
+1. 在JSONSchema设置placeholder内容后，在JSONEditor中，输入类型未添数值的时候可以看到输入提示
+1. 在JSONSchema设置isRequired后，在JSONEditor中，暂未实现
+1. 在JSONSchema设置default内容后，在JSONEditor中对应的字段有了默认值
+1. 在JSONSchema设置readOnly后，在JSONEditor中对应的字段会处于是否可编辑状态
+1. 在JSONSchema设置数值类型的minimum和maximum的数值后，在JSONEditor中对应的Number字段只能填写在minimum和maximum之间的数值，添加超过范围时会对用户进行提示
+1. 在JSONSchema设置Array数组类型的minimum-child、maximum-child的数值后，在JSONEditor中对应的Array字段至少需要保留minimum-child个子项，最多能添加maximum-child个子项
 
 
 ### 其他功能点
-* 1、提供大屏和小屏两中展示模式；
-* 2、支持JSONView模式的类型组件：8个特殊类型组件（Object、Array）
+1. 提供大屏和小屏两中展示模式；
+1. 支持JSONView模式的类型组件：8个特殊类型组件（Object、Array）
