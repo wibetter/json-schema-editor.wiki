@@ -1,4 +1,4 @@
-## json-schema-editor功能组件（后续简称JSONSchema）
+## json-schema-editor功能组件（简称JSONSchema）
 > 主要用于json结构/格式的可视化编辑，通过JSONSchema可视化界面可以生成一份对应的schema数据；
 
 ## 新版JSONSchema功能点
