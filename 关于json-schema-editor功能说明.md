@@ -9,9 +9,9 @@
 1. 复杂嵌套（支持Object嵌套Object和Array类型、支持Array嵌套Array类型）
 1. 高级配置功能（用于编辑description、placeholder、isRequired、default、readOnly、数值类型的minimum和maximum、数组类型的minimum-child、maximum-child属性）
 
-## 示例
+## 功能示例
 
-##### JSON数据源（jsonData）：
+##### JSON结构数据源（jsonSchema）：
 ```
 {
         type: 'object',
